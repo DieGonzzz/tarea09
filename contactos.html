@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>CONTACTOS | Condor Xtreme</title>
+    <link rel="shortcut icon" href="img/condor.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div id="contenedor" style="background-color: white;">
+    <header>
+        <a href="https://www.condorxtreme.com/" aria-label="Condor Xtreme home">
+            <img src="img/logo.png" alt="logo">
+        </a>
+        <nav id="main-nav" aria-label="Menú principal">
+            <ul id="menu">
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="destino.html">DESTINOS</a></li>
+                <li><a href="contacto.html" aria-current="page">CONTACTOS</a></li>
+                <li><a href="video.html">VIDEOS</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h5>contactos</h5>
+
+    <main>
+        <section class="contact-column info" aria-labelledby="info-titulo">
+            <h2 id="info-titulo">Información de Contacto</h2>
+
+            <table class="contact-table" role="table" aria-describedby="info-desc">
+                <caption id="info-desc">Datos de contacto y horario de atención</caption>
+                <tbody>
+                    <tr>
+                        <th scope="row">Dirección</th>
+                        <td>Explanada Costa Verde del Distrito de Magdalena del Mar, Lima, Perú.<br>Av. G. Terrarque 731, Jirón Noemí</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Teléfonos</th>
+                        <td>+51 947 392 102 · +51 1 234 5678</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Email</th>
+                        <td><a href="mailto:contact@condorxtreme.com">contact@condorxtreme.com</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Horario</th>
+                        <td>Área de Ventas: Lunes a Viernes de 08:00 a 18:00</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <hr class="separator">
+
+            <section aria-labelledby="tabla-info">
+                <h3 id="tabla-info">Tabla de tarifas (ejemplo)</h3>
+                <table class="contact-table" aria-label="Tarifas de servicio">
+                    <thead>
+                        <tr>
+                            <th>Servicio</th>
+                            <th>Desde</th>
+                            <th>Hasta</th>
+                            <th>Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Traslado a Miraflores</td>
+                            <td>Magdalena</td>
+                            <td>Miraflores</td>
+                            <td>S/ 25</td>
+                        </tr>
+                        <tr>
+                            <td>Traslado a Aeropuerto</td>
+                            <td>Magdalena</td>
+                            <td>Jorge Chávez</td>
+                            <td>S/ 85</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </section>
+
+        <section class="contact-column formulario" aria-labelledby="form-titulo">
+            <h2 id="form-titulo">Escríbenos</h2>
+
+            <form id="contactForm" class="contacto-form" action="#" method="post" novalidate aria-describedby="form-desc">
+                <p id="form-desc">Rellena los campos obligatorios (*) y presiona ENVIAR. Validación en el navegador y JavaScript complementario.</p>
+
+                <div class="form-row">
+                    <label for="nombre">Nombre y Apellido *</label>
+                    <input id="nombre" name="nombre" type="text" required minlength="3" placeholder="Ej. Juan Pérez" />
+                    <div class="field-error" id="error-nombre">Introduce tu nombre (mínimo 3 caracteres).</div>
+                </div>
+
+                <div class="form-row">
+                    <label for="celular">Celular *</label>
+                    <input id="celular" name="celular" type="tel" required pattern="^\+?\d[\d\s-]{6,}$" placeholder="+51 947392102" aria-describedby="celular-help" />
+                    <small id="celular-help">Formato: solo números o prefijo +51. Mínimo 7 dígitos.</small>
+                    <div class="field-error" id="error-celular">Introduce un teléfono válido (por ejemplo +51947392102 o 947392102).</div>
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Correo electrónico *</label>
+                    <input id="email" name="email" type="email" required placeholder="tu@correo.com" />
+                    <div class="field-error" id="error-email">Introduce un correo válido.</div>
+                </div>
+
+                <div class="form-row">
+                    <label for="ruc">RUC (opcional)</label>
+                    <input id="ruc" name="ruc" type="text" inputmode="numeric" pattern="^\d{11}$" placeholder="11 dígitos (ej. 20123456789)" />
+                    <div class="field-error" id="error-ruc">Si indica RUC, debe tener 11 dígitos.</div>
+                </div>
+
+                <div class="form-row">
+                    <label for="mensaje">Mensaje *</label>
+                    <textarea id="mensaje" name="mensaje" required minlength="10" placeholder="Detalle tu requerimiento, punto de inicio y fin, tipo de unidad, # personas, fecha y horario del servicio."></textarea>
+                    <div class="field-error" id="error-mensaje">El mensaje debe tener al menos 10 caracteres.</div>
+                </div>
+
+                <div class="actions">
+                    <button type="submit" class="primary" id="btnEnviar">ENVIAR</button>
+                    <button type="reset" aria-label="Limpiar formulario">LIMPIAR</button>
+                </div>
+
+                <div id="form-status" role="status" aria-live="polite"></div>
+            </form>
+        </section>
+
+        <aside class="contact-column mapa" aria-labelledby="map-titulo">
+            <h2 id="map-titulo">Mapa - Ubicación</h2>
+
+            <iframe
+                class="map-embed"
+                title="Mapa Condor Xtreme - Explanada Costa Verde"
+                src="https://www.google.com/maps?q=Explanada+Costa+Verde+Magdalena+del+Mar+Lima&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            <p class="map-info">Dirección: Explanada Costa Verde, Magdalena del Mar.<br>Tel: <a href="tel:+51947392102">+51 947 392 102</a></p>
+        </aside>
+    </main>
+
+    <footer>
+        <h4>© Condor Xtreme 2024 Todos los derechos reservados</h4>
+        <div class="footer-inner">
+            <address>
+                <ul>
+                    <li>Explanada Costa Verde del Distrito de Magdalena del Mar</li>
+                    <li><a href="tel:+51947392102">+51 947392102</a></li>
+                    <li><a href="mailto:contact@condorxtreme.com">contact@condorxtreme.com</a></li>
+                </ul>
+            </address>
+
+            <nav aria-label="Redes sociales">
+                <p class="redes-label">Redes Sociales:</p>
+                <ul id="redes">
+                    <li><a href="https://web.facebook.com/condorXtreme" aria-label="Facebook Condor Xtreme"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="https://www.instagram.com/condor_xtreme" aria-label="Instagram Condor Xtreme"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="https://api.whatsapp.com/send/?phone=51947392102" aria-label="WhatsApp Condor Xtreme"><i class="fa-brands fa-whatsapp"></i></a></li>
+                    <li><a href="https://www.youtube.com/condorxtremeperu" aria-label="YouTube Condor Xtreme"><i class="fa-brands fa-youtube"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+  </div>
+</body>
+</html>
